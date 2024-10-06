@@ -12,4 +12,5 @@ source: https://x.com/twiecki/status/1419643718110437378
 <img width="894" alt="Screenshot 2024-10-06 at 11 33 38 AM" src="https://github.com/user-attachments/assets/1b82eeaf-4701-41f2-bff4-cf3239c68381">
 <img width="894" alt="Screenshot 2024-10-06 at 11 34 23 AM" src="https://github.com/user-attachments/assets/b05f9ab0-f2bf-4542-b684-abbebc9752bc">
 Bayesian structural time series (BSTS)
+
 Typically use a dozen/two dozen time series in practice 
